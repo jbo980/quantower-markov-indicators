@@ -106,6 +106,10 @@ Each folder holds one `.cs` file. To build one:
 3. Build to `Settings\Scripts\Indicators\<Name>` under your Quantower folder.
 4. In Quantower, add the indicator to a chart from the Indicators list.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Disclaimer
 
 This code is shared for educational purposes. It is not investment advice or a recommendation to trade. A transition matrix describes what happened in the lookback window and says nothing certain about what happens next. No performance is claimed or implied.
